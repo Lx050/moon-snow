@@ -1,0 +1,15 @@
+{
+  "title": "月色与雪色之外",
+  "author": "maniforld",
+  "base": "https://moon-snow.maniforld.com/book/",
+  "notice": "本书为半纪实小说。人物姓名已作小说化处理，场景、对话与内心叙述包含文学虚构，不能据此判断现实人物的经历或意愿。",
+  "revision": "网页版依据 V6.0 全本修订语言：第一至二十三章删去重复的旁白、合并零碎段落，第二十四至三十二章基本保持原样。章序、章题、情节、日期与聊天引文均未改动，也不补写现实人物的回应。",
+  "parts": [
+    {"n": 1, "label": "第一部", "title": "相遇是一件很小的事", "date": "2024年8月至11月", "first": 1},
+    {"n": 2, "label": "第二部", "title": "冬天以后", "date": "2024年12月至2025年春末", "first": 7},
+    {"n": 3, "label": "第三部", "title": "各自的方向", "date": "2025年夏至2026年1月", "first": 14},
+    {"n": 4, "label": "第四部", "title": "并肩的时候", "date": "2026年初至6月", "first": 21},
+    {"n": 5, "label": "第五部", "title": "月色与雪色之外", "date": "2026年6月至7月", "first": 28}
+  ],
+  "objects": {"1": "campus-card", "2": "campus-card", "3": "headphones", "4": "headphones", "5": "envelope", "6": "envelope", "7": "envelope", "8": "branch", "9": "nib", "10": "picture-frame", "11": "double-moon", "12": "nib", "13": "nib", "14": "picture-frame", "15": "nib", "16": "campus-card", "17": "campus-card", "18": "envelope", "19": "envelope", "20": "picture-frame", "21": "sketch-and-pen", "22": "picture-frame", "23": "sketch-and-pen", "24": "ticket", "25": "ticket", "26": "chair", "27": "nib", "28": "chair", "29": "sketch-and-pen", "30": "picture-frame", "31": "branch", "32": "sketch-and-pen"}
+}
