@@ -265,3 +265,38 @@ html.still{scroll-behavior:auto}
 }
 .still #c5 .chat::before{display:none}
 @media(max-width:720px){.switch{left:7px;top:7px}}
+
+
+/* The binding leaves the window and goes down the paper, clear of the copy. */
+.archive-binding{position:absolute;inset:0 auto auto 0;width:100%;overflow:hidden;
+  pointer-events:none;z-index:3;opacity:.82}
+.archive-binding path,.archive-binding circle{vector-effect:non-scaling-stroke}
+.archive-binding .unread{opacity:.17}
+.threads-lead,.threads-tail{opacity:.82}
+.portrait.dark .threads-lead,.portrait.dark .threads-tail{opacity:.27}
+#record .etch::after{content:"";display:block;height:1px;width:100%;position:absolute;
+  top:50%;right:100%;background:linear-gradient(to right,transparent,currentColor);
+  transform:scaleX(var(--ink-at,0));transform-origin:left;opacity:.25}
+#record .etch{--ink-at:0}
+#record .current .etch{--ink-at:1}
+#record #c4 blockquote,#record #c4 .chat{--trace-tone:var(--lake)}
+#record #c1 .chat,#record #c8 .chat{--trace-tone:var(--lake)}
+#record .chat::after{content:"";display:block;position:absolute;pointer-events:none;
+  inset:0;background:linear-gradient(98deg,transparent,var(--trace-tone,var(--rust)) 52%,transparent);
+  opacity:calc(.08 * var(--margin-light,0));z-index:-1}
+#record .chat{isolation:isolate}
+.framing{width:100%;margin:52px auto 0;position:relative;isolation:isolate}
+.framing::before,.framing::after{content:"";display:block;position:absolute;z-index:-1;pointer-events:none}
+.framing::before{inset:6px 3px -5px 2px;border:1px solid var(--line)}
+.framing::after{inset:6% 4% 0 3%;background:#15344724;box-shadow:2px 12px 22px 0 #11283b17;transform:rotate(-1deg)}
+.fold-end{width:100%;height:auto;display:block}
+.framing .tie-inner,.framing .tie-outer{opacity:calc(.64 * var(--framed,0))}
+.framing .end-paper{opacity:calc(.82 + .18 * var(--framed,1))}
+.still .archive-binding,.still .framing,.still #record .etch,.still #record .chat::after{display:none}
+@media(max-width:1060px){#record .etch::after{content:none}}
+@media(max-width:720px){
+  .framing{margin-top:36px}
+  .archive-binding{opacity:.9}
+}
+@media(prefers-reduced-motion:reduce),print{.archive-binding{display:none}}
+@media print{.framing{display:none}}
